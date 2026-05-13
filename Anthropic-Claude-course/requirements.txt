@@ -1,0 +1,12 @@
+anthropic>=0.101.0
+python-dotenv
+httpx
+rank-bm25
+numpy
+jupyter
+ipykernel
+pypdf
+Pillow
+mcp
+tqdm
+tiktoken
